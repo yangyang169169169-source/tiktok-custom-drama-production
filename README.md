@@ -1,6 +1,6 @@
 # 短剧 Skill：客户成稿与资产
 
-发布版本：`v2026.11.27.1` · 2026-11-27 · 公开规则版。
+发布版本：`v2026.11.29.1` · 2026-11-29 · 公开规则版。
 
 客户正式稿最小校对及步骤1—4的角色、场景、道具规划与获授权生成。
 
@@ -8,7 +8,8 @@
 
 ## 本次更新
 
-人物定妆增加正脸颊颌验收。平视正脸比较嘴角高度及略低处的左右轮廓，发现无依据的单侧凸起时定位到具体一段做局部修正。首套验收通过后用作锁脸母版，后续换装继续核对该处。保留角色原有五官、骨相与有依据的自然差异。 详见[正脸颊颌验收与局部返修](references/人物肤质脸型与服装验收.md#8-正脸颊颌轮廓与局部返修)。
+- 正式场景图前，以同一代表空间生成 A／B／C 三张风格参考，选定方向后再制作正式场景图。已有认可方向可复用。
+- 每剧维护 `视频影调总纲.md`，明确电影参考、摄影机、镜头、光色与质感。每段独立视频提示词逐字写入一次确认版正文，画布保存后逐节点回读。
 
 ## 定妆板与人物标准
 
@@ -25,7 +26,7 @@
 
 ## 下载和核验
 
-从[本次 Release](https://github.com/yangyang169169169-source/tiktok-custom-drama-production/releases/tag/v2026.11.27.1)下载 `tiktok-custom-drama-production-v2026.11.27.1.zip` 及其 `.sha256`。先核对 ZIP，再核对解压后的 `SOURCE_SHA256.json` 和 `FILES.sha256`。
+从[本次 Release](https://github.com/yangyang169169169-source/tiktok-custom-drama-production/releases/tag/v2026.11.29.1)下载 `tiktok-custom-drama-production-v2026.11.29.1.zip` 及其 `.sha256`。先核对 ZIP，再核对解压后的 `SOURCE_SHA256.json` 和 `FILES.sha256`。
 
 安装前备份旧版及接收者的定制配置，核对实际加载入口。默认新项目放 `.agents/skills/tiktok-custom-drama-production/`；已有权威维护目录或符号链接时沿用原入口。不要覆盖账号、其他 Skill、AGENTS.md 或项目。
 
