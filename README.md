@@ -1,12 +1,18 @@
 # 短剧 Skill：客户成稿与资产
 
-发布版本：`v2026.11.29.1` · 2026-11-29 · 公开规则版。
+发布版本：`v2026.12.09.1` · 2026-12-09 · 公开规则版。
 
 客户正式稿最小校对及步骤1—4的角色、场景、道具规划与获授权生成。
 
 入口：[SKILL.md](SKILL.md)。完整同步步骤和可转发指令见[HANDOFF.md](HANDOFF.md)。
 
 ## 本次更新
+
+- 每套人物造型都复核清晰正脸的双侧下颊。按角色原有骨相写明两侧收束，局部修整后再次检查。
+- 换装、改发型和局部返修从合格定妆板开始，明确保护两张面部近景。肤质保持真实、细滑水润、匀净通透。
+- 最终稿在同一视角和尺度对照底图。任一近景的五官或肤质退化时保留待修，合格后再锁脸、入库或交接。
+
+## 场景与影调
 
 - 正式场景图前，以同一代表空间生成 A／B／C 三张风格参考，选定方向后再制作正式场景图。已有认可方向可复用。
 - 每剧维护 `视频影调总纲.md`，明确电影参考、摄影机、镜头、光色与质感。每段独立视频提示词逐字写入一次确认版正文，画布保存后逐节点回读。
@@ -26,7 +32,7 @@
 
 ## 下载和核验
 
-从[本次 Release](https://github.com/yangyang169169169-source/tiktok-custom-drama-production/releases/tag/v2026.11.29.1)下载 `tiktok-custom-drama-production-v2026.11.29.1.zip` 及其 `.sha256`。先核对 ZIP，再核对解压后的 `SOURCE_SHA256.json` 和 `FILES.sha256`。
+从[本次 Release](https://github.com/yangyang169169169-source/tiktok-custom-drama-production/releases/tag/v2026.12.09.1)下载 `tiktok-custom-drama-production-v2026.12.09.1.zip` 及其 `.sha256`。先核对 ZIP，再核对解压后的 `SOURCE_SHA256.json` 和 `FILES.sha256`。
 
 安装前备份旧版及接收者的定制配置，核对实际加载入口。默认新项目放 `.agents/skills/tiktok-custom-drama-production/`；已有权威维护目录或符号链接时沿用原入口。不要覆盖账号、其他 Skill、AGENTS.md 或项目。
 
