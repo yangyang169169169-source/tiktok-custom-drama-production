@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.09.1",
-  "tag": "v2026.12.09.1",
-  "date": "2026-12-09",
+  "version": "2026.12.11.1",
+  "tag": "v2026.12.11.1",
+  "date": "2026-12-11",
   "skill": "tiktok-custom-drama-production",
   "visibility": "public_rules_only",
   "source_sha256": {
-    "SKILL.md": "78adbc426961f6f044c53bee6ef69e31cc505a7ca7f86c1b1f44cd85573b7e75",
+    "SKILL.md": "6908c43f459a5ab01fd95f78cdc2064d1e722ac1ce889a4c4c5de66f65be8815",
     "agents/openai.yaml": "5282709143cfce5f31b7453e9296ec255797e4a29d0492fa4becdd70d268a44c",
     "references/主演审美参考.md": "917a6ac86768d04116a61f65ab4e67a15d87a9ec50de826e868e3b7404d1fbd8",
     "references/人物肤质脸型与服装验收.md": "2ee23fcb87d83ff07c113c2bdd466e0a61e4c28b6e42f0fbc4ab2b3daa24d32a",
@@ -18,10 +18,11 @@
     "references/场景资产生成规则.md": "ba6462fedd7e6b1815d0b571b6747ef62162346fc50fcff2a1704982e6c5accd",
     "references/女性服装穿搭备选参考.md": "a54d6863210fcc49f70ad7ed4600ed376dba0af338c27ecdf4723381545e0324",
     "references/步骤1校对与最小修订规则.md": "051352062a24dc9de7220feb295b3e00db7c8e83db102e9c2105628df1d6c991",
-    "references/角色资产生成规则.md": "d6fea5569c01eec667df5ed966e9e8df122ba8276b01141bb6b452f9915dd0d6",
-    "references/资产规划与按需生成规则.md": "d10e5c22593dddf4b0784f04b8a09ce2f06dda2ae5e200a9a3172dbb74be0126",
+    "references/角色资产生成规则.md": "c29d2de67f97dafb20a7eed5fc8edd357a54e1135f7cb523dd847eb4043ae01d",
+    "references/资产规划与按需生成规则.md": "f8dad423377865aecd3d8900db695bc71a72f0d04f47cdddb8728b7594a2531a",
     "references/道具资产生成规则.md": "757a5bc5749dde30629fa1b26ea6216254ed83ec10b5bda1f81da0bf157ee9d0",
-    "references/全剧影调与场景风格参考.md": "8b168236648ad9dbda7673c14f41f2cb6404f7a6c075c334d74496fe7760d444"
+    "references/全剧影调与场景风格参考.md": "8b168236648ad9dbda7673c14f41f2cb6404f7a6c075c334d74496fe7760d444",
+    "references/人物伤态资产与连续性.md": "81f56ba0feb64319ded83a4a0fc16d60e8569275a44061baf2beb0dde45b13c5"
   },
   "publish_adaptations": [
     "保留既有公开版可迁移路径及纯文字审美规则，不含私人参考图片与本机资料",
@@ -29,15 +30,18 @@
     "公开规则、双近景构图、提示词与图片验收同步；本机自有配置保留。",
     "短剧步骤2与改编步骤5同步采用正脸颊颌专项，公开包沿用可迁移配置。",
     "新增剧级影调和正式场景图前三选一的通用规则。",
-    "将本轮正脸双侧下颊、五官及肤质保真编辑同步到公开入口与生成模板。改编公开版的人物模板和执行规则放在角色资产生成规则中，来源对应本地步骤5。"
+    "将本轮正脸双侧下颊、五官及肤质保真编辑同步到公开入口与生成模板。改编公开版的人物模板和执行规则放在角色资产生成规则中，来源对应本地步骤5。",
+    "公开版同步伤态资产与跨场规则，沿用公开版流程与参考库配置。"
   ],
   "files": {
-    "SKILL.md": "46d0569b5dd628a8c33ee21eeb1fdb5493a20bca430929e17f49f8e28e1bd4ec",
+    "SKILL.md": "311b250f3f243845eb7ab436f293ec68321c1614cfcf8f9ee1319dfc4e672fdc",
     "agents/openai.yaml": "5282709143cfce5f31b7453e9296ec255797e4a29d0492fa4becdd70d268a44c",
     "references/主演审美参考.md": "ff2cd6b707d932095649af790e56ad0de195171c8740f8a678b6bf7f42807d9f",
+    "references/人物伤态资产与连续性.md": "81f56ba0feb64319ded83a4a0fc16d60e8569275a44061baf2beb0dde45b13c5",
     "references/人物肤质脸型与服装验收.md": "0eba55807ed4e05269770bafc10cf2f3622ca89299bd682982b14171009234f1",
     "references/人物资产辨识度与视频参考.md": "27e672830480698069b709f9114bca6326e731ca892aac58c57175010bfcd34d",
     "references/人物选角与跨剧差异化.md": "3f9d3cbd6b65c95338c93dfcd0fecab0526fbd135062ca4cfed7f75b2b4011b6",
+    "references/全剧影调与场景风格参考.md": "8b168236648ad9dbda7673c14f41f2cb6404f7a6c075c334d74496fe7760d444",
     "references/共享主演参考库.md": "01d22848ff62209e6d782af353360871429486eedb953af5e8decaf1f34b8460",
     "references/共享主演参考库配置.json": "ec4dd24aa55f854f96801f74fa574db481925160c2a55ae7f28c448a0f9dd66a",
     "references/内容安全与叙事边界.md": "de424716cee0c57d6f72f091b5a98cac096009046d318c8105727f2eb8f23b93",
@@ -45,9 +49,8 @@
     "references/场景资产生成规则.md": "ba6462fedd7e6b1815d0b571b6747ef62162346fc50fcff2a1704982e6c5accd",
     "references/女性服装穿搭备选参考.md": "d2214ecd1a0d5b3708b32ff64ffa8c87c7ff19a8fce11a2ce95b2accf7ac8bd8",
     "references/步骤1校对与最小修订规则.md": "051352062a24dc9de7220feb295b3e00db7c8e83db102e9c2105628df1d6c991",
-    "references/角色资产生成规则.md": "5273b87c8f426990be499ba4312b6cfbe57b38a6c601ec72ae0fe6cf28667f3e",
-    "references/资产规划与按需生成规则.md": "d10e5c22593dddf4b0784f04b8a09ce2f06dda2ae5e200a9a3172dbb74be0126",
-    "references/道具资产生成规则.md": "757a5bc5749dde30629fa1b26ea6216254ed83ec10b5bda1f81da0bf157ee9d0",
-    "references/全剧影调与场景风格参考.md": "8b168236648ad9dbda7673c14f41f2cb6404f7a6c075c334d74496fe7760d444"
+    "references/角色资产生成规则.md": "1dff71fc273b4afe8183e29a6cd197009287f73e147c881dc104ef9a720aac7d",
+    "references/资产规划与按需生成规则.md": "f8dad423377865aecd3d8900db695bc71a72f0d04f47cdddb8728b7594a2531a",
+    "references/道具资产生成规则.md": "757a5bc5749dde30629fa1b26ea6216254ed83ec10b5bda1f81da0bf157ee9d0"
   }
 }
